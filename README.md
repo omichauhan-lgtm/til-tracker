@@ -140,3 +140,4 @@ Automated workspace for logging daily study patterns, system design trade-offs, 
 | 2026-11-26 | **System Design** | [Consistent Hashing in Distributed Systems](./logs/2026-11-26.md) |
 | 2026-11-27 | **System Design** | [Consistent Hashing in Distributed Systems](./logs/2026-11-27.md) |
 | 2026-11-28 | **Data Modeling** | [Star Schema vs Snowflake Schema in Data Warehouses](./logs/2026-11-28.md) |
+| 2026-11-29 | **Caching Systems** | [Redis Event Loop & Memory Eviction Policies](./logs/2026-11-29.md) |
