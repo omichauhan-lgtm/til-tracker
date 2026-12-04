@@ -144,3 +144,4 @@ Automated workspace for logging daily study patterns, system design trade-offs, 
 | 2026-11-30 | **Storage Engines** | [Log-Structured Merge-Trees (LSM Trees)](./logs/2026-11-30.md) |
 | 2026-12-01 | **Database Transactions** | [Optimistic vs Pessimistic Concurrency Control](./logs/2026-12-01.md) |
 | 2026-12-03 | **API Architecture** | [Idempotency Keys in Payment & API Gateway Design](./logs/2026-12-03.md) |
+| 2026-12-04 | **Concurrency Systems** | [Asynchronous Concurrency: Thread Pools vs Event Loops](./logs/2026-12-04.md) |
