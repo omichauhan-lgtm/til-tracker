@@ -147,3 +147,4 @@ Automated workspace for logging daily study patterns, system design trade-offs, 
 | 2026-12-04 | **Concurrency Systems** | [Asynchronous Concurrency: Thread Pools vs Event Loops](./logs/2026-12-04.md) |
 | 2026-12-05 | **Storage Engines** | [Log-Structured Merge-Trees (LSM Trees)](./logs/2026-12-05.md) |
 | 2026-12-06 | **System Design** | [Consistent Hashing in Distributed Systems](./logs/2026-12-06.md) |
+| 2026-12-07 | **Data Structures** | [Bloom Filters: Space-Efficient Probabilistic Sets](./logs/2026-12-07.md) |
