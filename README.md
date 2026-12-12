@@ -152,3 +152,4 @@ Automated workspace for logging daily study patterns, system design trade-offs, 
 | 2026-12-09 | **Storage Engines** | [Log-Structured Merge-Trees (LSM Trees)](./logs/2026-12-09.md) |
 | 2026-12-10 | **Storage Engines** | [SSTable Compaction: Size-Tiered vs Leveled](./logs/2026-12-10.md) |
 | 2026-12-11 | **Caching Systems** | [Redis Event Loop & Memory Eviction Policies](./logs/2026-12-11.md) |
+| 2026-12-12 | **Database Transactions** | [Optimistic vs Pessimistic Concurrency Control](./logs/2026-12-12.md) |
