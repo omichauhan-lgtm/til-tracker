@@ -157,3 +157,4 @@ Automated workspace for logging daily study patterns, system design trade-offs, 
 | 2026-12-14 | **Caching Systems** | [Redis Event Loop & Memory Eviction Policies](./logs/2026-12-14.md) |
 | 2026-12-16 | **Database Transactions** | [Optimistic vs Pessimistic Concurrency Control](./logs/2026-12-16.md) |
 | 2026-12-17 | **Database Transactions** | [Optimistic vs Pessimistic Concurrency Control](./logs/2026-12-17.md) |
+| 2026-12-18 | **Data Streaming** | [Kafka Partitioning and Consumer Group Rebalancing](./logs/2026-12-18.md) |
