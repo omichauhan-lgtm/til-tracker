@@ -161,3 +161,4 @@ Automated workspace for logging daily study patterns, system design trade-offs, 
 | 2026-12-19 | **Data Structures** | [Bloom Filters: Space-Efficient Probabilistic Sets](./logs/2026-12-19.md) |
 | 2026-12-20 | **Database Transactions** | [Optimistic vs Pessimistic Concurrency Control](./logs/2026-12-20.md) |
 | 2026-12-21 | **Database Transactions** | [Optimistic vs Pessimistic Concurrency Control](./logs/2026-12-21.md) |
+| 2026-12-22 | **Database Transactions** | [Optimistic vs Pessimistic Concurrency Control](./logs/2026-12-22.md) |
