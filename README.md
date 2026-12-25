@@ -164,3 +164,4 @@ Automated workspace for logging daily study patterns, system design trade-offs, 
 | 2026-12-22 | **Database Transactions** | [Optimistic vs Pessimistic Concurrency Control](./logs/2026-12-22.md) |
 | 2026-12-23 | **Distributed Systems** | [CAP Theorem: PACELC Extension](./logs/2026-12-23.md) |
 | 2026-12-24 | **Data Streaming** | [Kafka Partitioning and Consumer Group Rebalancing](./logs/2026-12-24.md) |
+| 2026-12-25 | **Data Structures** | [Bloom Filters: Space-Efficient Probabilistic Sets](./logs/2026-12-25.md) |
