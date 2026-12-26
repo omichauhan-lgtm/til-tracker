@@ -165,3 +165,4 @@ Automated workspace for logging daily study patterns, system design trade-offs, 
 | 2026-12-23 | **Distributed Systems** | [CAP Theorem: PACELC Extension](./logs/2026-12-23.md) |
 | 2026-12-24 | **Data Streaming** | [Kafka Partitioning and Consumer Group Rebalancing](./logs/2026-12-24.md) |
 | 2026-12-25 | **Data Structures** | [Bloom Filters: Space-Efficient Probabilistic Sets](./logs/2026-12-25.md) |
+| 2026-12-26 | **Data Modeling** | [Star Schema vs Snowflake Schema in Data Warehouses](./logs/2026-12-26.md) |
