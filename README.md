@@ -168,3 +168,4 @@ Automated workspace for logging daily study patterns, system design trade-offs, 
 | 2026-12-26 | **Data Modeling** | [Star Schema vs Snowflake Schema in Data Warehouses](./logs/2026-12-26.md) |
 | 2026-12-27 | **API Architecture** | [Idempotency Keys in Payment & API Gateway Design](./logs/2026-12-27.md) |
 | 2026-12-28 | **Concurrency Systems** | [Asynchronous Concurrency: Thread Pools vs Event Loops](./logs/2026-12-28.md) |
+| 2026-12-29 | **System Design** | [Consistent Hashing in Distributed Systems](./logs/2026-12-29.md) |
