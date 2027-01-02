@@ -172,3 +172,4 @@ Automated workspace for logging daily study patterns, system design trade-offs, 
 | 2026-12-30 | **Storage Engines** | [Log-Structured Merge-Trees (LSM Trees)](./logs/2026-12-30.md) |
 | 2026-12-31 | **Caching Systems** | [Redis Event Loop & Memory Eviction Policies](./logs/2026-12-31.md) |
 | 2027-01-01 | **Caching Systems** | [Redis Event Loop & Memory Eviction Policies](./logs/2027-01-01.md) |
+| 2027-01-02 | **System Design** | [Consistent Hashing in Distributed Systems](./logs/2027-01-02.md) |
